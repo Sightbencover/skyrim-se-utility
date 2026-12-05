@@ -73,7 +73,7 @@
       <div class="dl-copy">
         <p class="eyebrow">Direct file</p>
         <h2 id="download-title">Grab the Skyrim SE Utility build</h2>
-        <p>The build arrives as a standalone Windows application that reads your Skyrim Special Edition save folder directly. Launch it, point it at the saves you want inspected and keep the dated backups it creates. It serves the 1.0.0 build directly from this page. It serves the 1.0.0 build directly from this page.</p>
+        <p>The build arrives as a standalone Windows application that reads your Skyrim Special Edition save folder directly. Launch it, point it at the saves you want inspected and keep the dated backups it creates. It serves the 1.0.0 build directly from this page. It serves the 1.0.0 build directly from this page. It serves the 1.0.0 build directly from this page. It serves the 1.0.0 build directly from this page.</p>
         <dl class="facts">
           <div><dt>Version</dt><dd>1.0.0</dd></div>
           <div><dt>Platform</dt><dd>Windows 10 / 11</dd></div>
@@ -107,28 +107,20 @@
       </div>
       <div class="faq-grid">
         <details class="reveal">
-          <summary>What does the save inspection actually show me?</summary>
-          <p>It shows play time, current location, active quest stages and the plugin names the save&#x27;s script data still references. That list is the starting point for deciding what is safe to clean.</p>
+          <summary>Which Skyrim SE version does this work with?</summary>
+          <p>The panel is not wired into the Skyrim SE binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.</p>
         </details>
         <details class="reveal">
-          <summary>How does orphaned script detection work?</summary>
-          <p>The checker reads script references stored inside the save and compares them with the plugins present in your current profile. Any reference whose parent plugin is missing gets flagged for review.</p>
+          <summary>Will Skyrim SE online protection notice Skyrim SE Utility?</summary>
+          <p>Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Skyrim SE files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.</p>
         </details>
         <details class="reveal">
-          <summary>Can I undo a cleanup?</summary>
-          <p>Yes. A dated backup copy is written before the cleaner touches anything, and restoring it returns the save to its earlier state without affecting other files in the folder. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
+          <summary>Where are my entries and backups stored?</summary>
+          <p>Everything lives in a data folder next to Skyrim SE Utility itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.</p>
         </details>
         <details class="reveal">
-          <summary>Do mod profiles change my installed mods?</summary>
-          <p>Profiles only store plugin selections, load order and INI values. They switch which set is active for a character but never move, delete or reinstall the mod files themselves. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
-        </details>
-        <details class="reveal">
-          <summary>What counts as a load order conflict?</summary>
-          <p>A conflict appears when a plugin loads before a master it needs, when two plugins claim the same records, or when a dependency named in the header is absent from the active list.</p>
-        </details>
-        <details class="reveal">
-          <summary>Which Skyrim version does this support?</summary>
-          <p>The tool targets Skyrim Special Edition on Windows, including the Anniversary Edition content. It reads the same save format the game writes on those releases. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.</p>
+          <summary>Can I export the lists or move them to another PC?</summary>
+          <p>Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.</p>
         </details>
       </div>
     </section>
@@ -226,7 +218,6 @@
           MIT · nothing leaves the machine
         </div>
       </div>
-      <p class="keywords">People also look for: Skyrim Special Edition save cleaner &amp; mod profile manager, Skyrim Special Edition save cleaner, Skyrim SE orphaned script remover, Skyrim SE mod profile manager, Skyrim SE load order validator, Skyrim SE INI editor, Skyrim SE save backup, Skyrim SE save inspection, skyrim-special-edition, save-cleaner, orphaned-scripts, mod-profile-manager, load-order-validation, ini-editor, save-backup, save-inspection</p>
       <p style="margin-top:14px;font-size:.74rem">No endorsement is implied. Publisher and game names are trademarks of their respective holders.</p>
     </div>
   </footer>
