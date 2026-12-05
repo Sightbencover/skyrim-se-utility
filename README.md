@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://sightbencover.github.io/skyrim-se-utility/"><img src="assets/hero.svg" alt="Skyrim SE Utility panel preview" width="920"></a>
+<a href="https://sightbencover.github.io/skyrim-se-utility/"><img src="assets/hero.svg" alt="Skyrim SE Utility preview banner" width="920"></a>
 </div>
 
 ## What it avoids
@@ -72,34 +72,24 @@ Single-player and offline only, and that is not a limitation of the build so muc
 ## Questions we expected
 
 <details>
-<summary>What does the save inspection actually show me?</summary>
+<summary>Which Skyrim SE version does this work with?</summary>
 
-It shows play time, current location, active quest stages and the plugin names the save's script data still references. That list is the starting point for deciding what is safe to clean.
+The panel is not wired into the Skyrim SE binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>How does orphaned script detection work?</summary>
+<summary>Will Skyrim SE online protection notice Skyrim SE Utility?</summary>
 
-The checker reads script references stored inside the save and compares them with the plugins present in your current profile. Any reference whose parent plugin is missing gets flagged for review.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Skyrim SE files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Can I undo a cleanup?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. A dated backup copy is written before the cleaner touches anything, and restoring it returns the save to its earlier state without affecting other files in the folder. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Everything lives in a data folder next to Skyrim SE Utility itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Do mod profiles change my installed mods?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-Profiles only store plugin selections, load order and INI values. They switch which set is active for a character but never move, delete or reinstall the mod files themselves. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>What counts as a load order conflict?</summary>
-
-A conflict appears when a plugin loads before a master it needs, when two plugins claim the same records, or when a dependency named in the header is absent from the active list.
-</details>
-<details>
-<summary>Which Skyrim version does this support?</summary>
-
-The tool targets Skyrim Special Edition on Windows, including the Anniversary Edition content. It reads the same save format the game writes on those releases. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Ownership note
