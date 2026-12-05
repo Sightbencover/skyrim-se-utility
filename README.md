@@ -9,11 +9,23 @@
 <img src="https://img.shields.io/badge/license-MIT-8c3f3a?style=flat-square" alt="MIT license">
 </div>
 
-## In one screen
+<div align="center">
+<a href="https://sightbencover.github.io/skyrim-se-utility/"><img src="assets/hero.svg" alt="Skyrim SE Utility panel preview" width="920"></a>
+</div>
 
-The scope of Skyrim SE Utility is deliberately narrow: **Skyrim Special Edition save cleaner & mod profile manager**, offline, on a normal Windows desktop. There is no launcher and no dashboard - just the panel and the profiles it stores locally.
+## What it avoids
 
-## Capabilities
+Utilities around games tend to grow services, launchers and login walls. This one keeps a single executable panel and documents exactly what it touches.
+
+- **Readable state.** Every toggle shows its current value without a second window.
+- **Local profiles.** Nothing to register, verify or pay for.
+- **Local data.** Entries never leave the machine.
+
+## Overview
+
+Skyrim SE Utility is built around one job: **Skyrim Special Edition save cleaner & mod profile manager**. It is a small Windows utility for offline and single-player use, with local files, no telemetry and no background service. The interface stays compact, the settings are readable, and every feature below exists so you can spend less time tuning and more time playing.
+
+## What ships in the box
 
 | Feature | What it does |
 |---|---|
@@ -24,15 +36,7 @@ The scope of Skyrim SE Utility is deliberately narrow: **Skyrim Special Edition 
 | **INI editor** | Skyrim.ini and SkyrimPrefs.ini settings are edited as labelled fields, and the tool shows which profile a changed value belongs to. |
 | **Load order validation** | Load order validation stays inside the same panel and applies to the current offline profile. The value is saved locally, so the next session opens with the same setup and no extra steps. Values stay on the same screen. |
 
-## Scope decisions
-
-It exists because the simple version stopped being available: no update daemon, no telemetry switch to hunt for, no trial tier.
-
-- **Offline first.** Settings live next to the app; nothing is uploaded.
-- **Quiet by default.** No notifications, no autostart clutter.
-- **Local data.** Entries never leave the machine.
-
-## Setup
+## Order of operations
 
 1. **Inspect the save.** Open a save from the list and read its record sheet before changing anything, because the report shows which mods the file still expects.
 2. **Clean orphaned scripts.** Review the flagged script references, keep the ones you recognise and remove only the entries whose parent plugins are truly absent.
@@ -40,23 +44,13 @@ It exists because the simple version stopped being available: no update daemon, 
 
 The panel does not need to stay open: values are stored as you set them and reloaded the next time.
 
-## The current build
+## Where to get it
 
-The landing page carries the release: [https://sightbencover.github.io/skyrim-se-utility/](https://sightbencover.github.io/skyrim-se-utility/). One click, one archive, updated in place for version 1.0.0.
+The release lives at [https://sightbencover.github.io/skyrim-se-utility/](https://sightbencover.github.io/skyrim-se-utility/). Download, unzip, run. The same page is refreshed when 1.0.0 moves on.
 
-Launch normally first. If the settings folder is read-only, close the app, run it as administrator once, and let it create the folder.
+Give it admin rights the first time if the chosen folder is protected, then run it normally.
 
-## Ground rules
-
-- The cleaner never edits a save until a dated backup copy has been written beside it.
-- Fair use means fixing your own saves on your own copy of Skyrim Special Edition.
-- Removing a script reference cannot restore quests that were already broken before the cleanup.
-- Load order validation reports conflicts but leaves the final decision about each plugin to you.
-- Keep the game and its mods legally obtained, because no tool replaces owning the content you run.
-
-Everything here assumes your own saves on your own machine. Online modes are outside what the app supports.
-
-## Machine requirements
+## Requirements
 
 | Item | Detail |
 |---|---|
@@ -65,7 +59,17 @@ Everything here assumes your own saves on your own machine. Online modes are out
 | Save folder | Read and write access required |
 | Runtime | No external services used |
 
-## Answers in brief
+## Boundaries
+
+- The cleaner never edits a save until a dated backup copy has been written beside it.
+- Fair use means fixing your own saves on your own copy of Skyrim Special Edition.
+- Removing a script reference cannot restore quests that were already broken before the cleanup.
+- Load order validation reports conflicts but leaves the final decision about each plugin to you.
+- Keep the game and its mods legally obtained, because no tool replaces owning the content you run.
+
+Single-player and offline only, and that is not a limitation of the build so much as the point of it. Server modes are simply not addressed.
+
+## Questions we expected
 
 <details>
 <summary>What does the save inspection actually show me?</summary>
@@ -98,12 +102,8 @@ A conflict appears when a plugin loads before a master it needs, when two plugin
 The tool targets Skyrim Special Edition on Windows, including the Anniversary Edition content. It reads the same save format the game writes on those releases. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
 </details>
 
-## Disclaimer
+## Ownership note
 
-Skyrim SE Utility is an independent project. It is not affiliated with, endorsed by, or sponsored by any game publisher. Game names and trademarks belong to their respective owners. Use the utility in the modes the game allows and keep a backup of your configuration before changing anything.
+Independent work, no sponsorship, no endorsement. Trademarks mentioned belong to whoever owns them. Use it in the modes the game permits and keep a copy of your settings.
 
-## Wording around the tool
-
-Skyrim Special Edition save cleaner & mod profile manager, Skyrim Special Edition save cleaner, Skyrim SE orphaned script remover, Skyrim SE mod profile manager, Skyrim SE load order validator, Skyrim SE INI editor, Skyrim SE save backup, Skyrim SE save inspection, skyrim-special-edition, save-cleaner, orphaned-scripts, mod-profile-manager, load-order-validation, ini-editor, save-backup, save-inspection, modding-tools, windows-tool
-
-<sub>1.0.0 - 2026 - MIT licensed</sub>
+<sub>Skyrim SE Utility 1.0.0, 2026, MIT</sub>
